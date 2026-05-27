@@ -83,7 +83,7 @@ function init() {
       advertsNotFound: 'We did not find any offers with chosen criteria.',
       filterBy: 'Filter by',
       locationTitle: 'Location',
-      categoryTitle: 'Job Category',
+      categoryTitle: 'Category',
       remoteTitle: 'Remote',
       onSiteTitle: 'On Site',
       hybridTitle: 'Hybrid',
